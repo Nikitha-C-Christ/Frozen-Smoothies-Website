@@ -1162,4 +1162,18 @@ footer p {
     border-radius: 10px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
 }
+@media (max-width: 768px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
 
+    section,
+    header,
+    footer {
+        width: 100%;
+        max-width: 100%;
+    }
+}
