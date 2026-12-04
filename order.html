@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Online | Frozen Smoothies</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         HEADER AND NAVIGATION
+    ================================== -->
+
+    <header>
+
+        <div class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img
+                        src="Images/frozen%20smoothies%20logo/frozen%20logo%20png.png"
+                        alt="Frozen Smoothies Logo"
+                    >
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#cart">My Cart</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================
+         ORDER PAGE INTRODUCTION
+    ================================== -->
+
+    <section class="order-hero">
+
+        <h1>Order Your Favourites!</h1>
+
+        <p>
+            Explore our menu, choose your favourites
+            and place your order.
+        </p>
+
+    </section>
+
+
+    <!-- =================================
+         MENU CATEGORIES
+    ================================== -->
+
+    <section id="categories">
+
+        <h2>Choose a Category</h2>
+
+        <div id="category-list">
+
+            <!-- Categories will load using JavaScript -->
+
+        </div>
+
+        <div id="category-products">
+
+            <!-- Products will appear here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SHOPPING CART
+    ================================== -->
+
+    <section id="cart">
+
+        <h2>My Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            Your cart is empty.
+
+        </div>
+
+        <h3>
+            Total: ₹<span id="cart-total">0</span>
+        </h3>
+
+        <br>
+
+        <button type="button" id="checkout-button">
+
+            Proceed to Checkout
+
+        </button>
+
+    </section>
+
+
+    <!-- =================================
+         CUSTOMER CHECKOUT
+    ================================== -->
+
+    <section id="checkout">
+
+        <h2>Customer Details</h2>
+
+        <form id="checkout-form">
+
+            <label for="customer-name">
+                Your Name
+            </label>
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="customer-phone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Enter your 10-digit mobile number"
+                pattern="[6-9][0-9]{9}"
+                maxlength="10"
+                required
+            >
+
+
+            <label for="order-type">
+                Choose Order Type
+            </label>
+
+            <select id="order-type" required>
+
+                <option value="">
+                    Select an option
+                </option>
+
+                <option value="Pickup">
+                    Store Pickup
+                </option>
+
+                <option value="Delivery">
+                    Home Delivery (Nearby Areas Only)
+                </option>
+
+            </select>
+
+
+            <label for="customer-address">
+                Delivery Address (if applicable)
+            </label>
+
+            <textarea
+                id="customer-address"
+                placeholder="Enter your complete delivery address"
+            ></textarea>
+
+
+            <!-- PAYMENT METHOD -->
+
+<label for="payment-method">
+    Choose Payment Method
+</label>
+
+<select id="payment-method" required
+    onchange="document.getElementById('upi-payment').style.display = this.value === 'UPI' ? 'block' : 'none';">
+
+    <option value="">Select Payment Method</option>
+
+    <option value="UPI">Online Payment (UPI)</option>
+
+</select>
+
+
+<!-- UPI PAYMENT QR CODE -->
+
+<div id="upi-payment" style="display: none;">
+
+    <h3>Pay Using UPI</h3>
+
+    <p>Scan this QR code using Google Pay, PhonePe or Paytm.</p>
+
+    <img
+    src="./Images/paytm-upi-qr.jpeg/paytm-upi-qr.jpeg.jpeg"
+        class="payment-qr"
+    >
+
+    <p><strong>UPI ID:</strong> paytm.s2ujhzh@pty</p>
+
+    <p>Please confirm your payment with the store through WhatsApp.</p>
+
+</div>
+
+            <button type="submit">
+
+                Place Order on WhatsApp
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="order.js"></script>
+
+</body>
+
+</html>
